@@ -6,7 +6,8 @@ The included **Protocol Wizard Card** is your main tool for exploring and config
 1. Edit a dashboard → **+ Add Card**
 2. Search for **"Protocol Wizard Card"**
 3. Select your device from the list (device_id from editor)
-4. Done!
+4. The UI of the card will be specific to the protocol (Modbus/SNMP.etc.) of the device selected for control
+5. Done!
 
 <p align="center">
   <img src="https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-card-modbus.png" width="350" alt="Modbus Wizard Card"/>
@@ -15,7 +16,7 @@ The included **Protocol Wizard Card** is your main tool for exploring and config
 </p>
 
 ### What the Card Does
-- Shows current device & protocol (auto-detected from hub). This need to filled in order to be able to communicate with a device
+- Shows current device & protocol (auto-detected from hub). This needs to filled in order to be able to communicate with a device
 - **Read**: Probe any register/OID instantly
 - **Write**: Test values (only on writable registers/OIDs)
 - **Raw mode**: See HEX, ASCII, binary output
