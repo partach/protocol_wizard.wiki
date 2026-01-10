@@ -28,3 +28,17 @@ Example structure:
     "allow_bits": false
   }
 ]
+```
+For SNMP:
+```
+[
+  {
+    "name": "System Description",
+    "address": "1.3.6.1.2.1.1.1.0",
+    "data_type": "string",
+    "read_mode": "get"
+  }
+]
+```
+Send your templates to me (@partach) — I can include them in future releases!
+See existing templates: [SDM630](https://github.com/partach/protocol_wizard/blob/main/templates/modbus/SDM630-full.json?referrer=grok.com)
