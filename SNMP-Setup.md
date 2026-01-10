@@ -10,6 +10,7 @@ Protocol Wizard supports **SNMP v1/v2c** (v3 planned).
    - Port (161 default)
    - Community String (usually "public" for read-only)
    - SNMP Version (1 or 2c)
+   - Use Template. If yes, selected template will pre install entities available if install successfull
    - Update Interval (seconds)
 3. Integration auto-tests connection → success = ready!
 
