@@ -38,14 +38,15 @@ Perfect for:
 More coming soon (MQTT, BACnet, KNX, HTTP/JSON…)
 
 ## Installation
-See → [Installation Guide](Installation)
+See → [[Installation-Guide]]
+
 
 ## Getting Started
-- [Modbus Setup](Modbus-Setup)
-- [SNMP Setup](SNMP-Setup)
-- [Using the Card](Using-the-Card)
-- [Templates](Templates)
-- [Advanced Options](Advanced-Options)
+- [[Modbus Setup]]
+- [[SNMP Setup]]
+- [[Using the Card]]
+- [[Templates]]
+- [[Advanced Options]]
 
 ## Support & Feedback
 - **Report bugs / request features**: [GitHub Issues](https://github.com/partach/protocol_wizard/issues)
