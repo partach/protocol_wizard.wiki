@@ -28,21 +28,24 @@ Protocol Wizard is a **powerful, user-friendly integration** that lets you conne
 
 Perfect for:
 - Modbus energy meters (SDM630, SDM230, etc.)
+- Modbus enabled Inverters, Waveshare relays, digital inputs, etc.
+- Generally all Modbus enabled devices
 - SNMP-enabled switches, routers, UPS, printers
 - Relay boards, industrial sensors, building automation
-- Any device where you want to avoid YAML hell
+- Any device where you want to avoid YAML mess and maintenance
 
 ## Quick Start
-1. Install via **HACS** (recommended) or manual download
+1. Install via **HACS** (recommended; comming) or manual download
+2. HACS --> Custom repository --> URL: partach/protocol_wizard, Type: Integration
 2. Add Integration → Select **Protocol Wizard**
 3. Choose protocol (Modbus or SNMP) → configure device
 4. Add the **Protocol Wizard Card** to a dashboard → probe and create entities live!
 
 ## Supported Protocols
 - **Modbus** — serial (RS-485) or TCP/UDP, multiple slaves
-- **SNMP** — v1/v2c/v3 (get, walk), community or auth
+- **SNMP** — v1/v2c (get, walk), community or auth
 
-More coming soon (MQTT, BACnet, KNX, HTTP/JSON…)
+More coming based on popular demand (MQTT, BACnet, KNX, ...)
 
 ## Installation
 See → [[Installation-Guide]]
