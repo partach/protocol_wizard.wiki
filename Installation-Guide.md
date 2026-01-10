@@ -26,4 +26,4 @@ If it doesn't appear:
 3. Follow the wizard for your protocol (Modbus or SNMP)
 4. Add the card to a dashboard → start exploring!
 
-Next: [Modbus Setup](Modbus-Setup) or [SNMP Setup](SNMP-Setup)
+Next: [[Modbus‐Setup]] or [[SNMP Setup]]
