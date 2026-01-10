@@ -12,6 +12,9 @@ Add, configure, test, and control devices using standard protocols — **complet
 ## Summary
 Protocol Wizard is a **powerful, user-friendly integration** that lets you connect almost any device speaking a standard protocol (Modbus, SNMP, and more coming soon) without touching YAML files.
 
+### But I have YAML today an i am not sure if i want to switch
+Understandable, see [[Switching over from YAML]]. You can test drive!
+
 ### Key Features
 - **Zero YAML** — full UI configuration (via the included Protocol Wizard Card)
 - **Runtime entity creation** — add, edit, delete sensors, numbers, selects at any time
@@ -57,6 +60,7 @@ See → [[Installation-Guide]]
 - [[Using the Card]]
 - [[Configuring Device]]
 - [[Templates]]
+- [[Switching over from YAML]]
 - [[Advanced Options]]
 
 ## Support & Feedback
