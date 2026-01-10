@@ -8,8 +8,14 @@ The included **Protocol Wizard Card** is your main tool for exploring and config
 3. Select your device from the list (device_id from editor)
 4. Done!
 
+<p align="center">
+  <img src="https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-card-modbus.png" width="350" alt="Modbus Wizard Card"/>
+  <img src="https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-card-snmp.png" width="350" alt="SNMP Wizard Card"/>
+  <br><em>Probe and control any register or OID in real-time with the included card</em>
+</p>
+
 ### What the Card Does
-- Shows current device & protocol (auto-detected from hub)
+- Shows current device & protocol (auto-detected from hub). This need to filled in order to be able to communicate with a device
 - **Read**: Probe any register/OID instantly
 - **Write**: Test values (only on writable registers/OIDs)
 - **Raw mode**: See HEX, ASCII, binary output
@@ -17,11 +23,11 @@ The included **Protocol Wizard Card** is your main tool for exploring and config
 - **Create entities**: Add permanent sensors/numbers/selects from discovered values
 
 ### Tips
-- Use **auto** for register type when discovering — card detects holding/input/coil
+- Use **auto** for register type when discovering — card detects holding/input/coil/discrete
 - For writes → **always select holding or coil** (auto is read-only safe)
-- Long SNMP results → use the multi-line textarea
-- Favorite OIDs/registers → save them as entities
+- Long SNMP results → use the multi-line textarea or tranform into a table view
+- Favorite OIDs/registers → save them as entities in the integration
 
 The card is **live** — changes apply instantly, no restarts.
 
-Next: [Templates](Templates)
+Next: [[Templates]]
