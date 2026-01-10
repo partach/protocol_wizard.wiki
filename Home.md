@@ -1,0 +1,55 @@
+Welcome to the protocol_wizard wiki!
+# Protocol Wizard
+
+**Universal protocol integration for Home Assistant**  
+Add, configure, test, and control devices using standard protocols — **completely from the UI, no YAML, no restarts**.
+
+![Protocol Wizard Card](https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-card-modbus.png)  
+*Read/write registers/OIDs live — perfect for discovery and testing*
+
+## Summary
+Protocol Wizard is a **powerful, user-friendly integration** that lets you connect almost any device speaking a standard protocol (Modbus, SNMP, and more coming soon) without touching YAML files.
+
+### Key Features
+- **Zero YAML** — full UI configuration (via the included Protocol Wizard Card)
+- **Runtime entity creation** — add, edit, delete sensors, numbers, selects at any time
+- **Live probing card** — read/write registers or OIDs instantly for testing
+- **Device templates** — one-click import for popular devices (e.g., SDM630, Waveshare relays)
+- **Multi-protocol support** — Modbus (serial + TCP/UDP) + SNMP (get/walk)
+- **No restarts needed** — changes apply instantly
+- **Advanced options** — scaling, offset, byte/word order, format strings, JSON options for selects
+
+Perfect for:
+- Modbus energy meters (SDM630, SDM230, etc.)
+- SNMP-enabled switches, routers, UPS, printers
+- Relay boards, industrial sensors, building automation
+- Any device where you want to avoid YAML hell
+
+## Quick Start
+1. Install via **HACS** (recommended) or manual download
+2. Add Integration → Select **Protocol Wizard**
+3. Choose protocol (Modbus or SNMP) → configure device
+4. Add the **Protocol Wizard Card** to a dashboard → probe and create entities live!
+
+## Supported Protocols
+- **Modbus** — serial (RS-485) or TCP/UDP, multiple slaves
+- **SNMP** — v1/v2c/v3 (get, walk), community or auth
+
+More coming soon (MQTT, BACnet, KNX, HTTP/JSON…)
+
+## Installation
+See → [Installation Guide](Installation)
+
+## Getting Started
+- [Modbus Setup](Modbus-Setup)
+- [SNMP Setup](SNMP-Setup)
+- [Using the Card](Using-the-Card)
+- [Templates](Templates)
+- [Advanced Options](Advanced-Options)
+
+## Support & Feedback
+- **Report bugs / request features**: [GitHub Issues](https://github.com/partach/protocol_wizard/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/partach/protocol_wizard/discussions)
+- **Buy me a coffee** if you love it! ☕ [PayPal](https://paypal.me/therealbean)
+
+Made with ❤️ for the Home Assistant community.
