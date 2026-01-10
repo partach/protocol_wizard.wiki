@@ -4,7 +4,7 @@ Templates let you import pre-defined entities for popular devices with one click
 This can be done during install of the device or via configuration later.
 
 ### How to Use During Install.
-See [[Installation Guide]]
+See [[Modbus‐Setup]] or [[SNMP Setup]]
 
 ### How to Use During Configuration.
 1. Go to your Protocol Wizard device → **Configure** (gear icon)
