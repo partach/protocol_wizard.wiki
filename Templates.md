@@ -2,17 +2,24 @@
 
 Templates let you import pre-defined entities for popular devices with one click — no manual entry needed.
 This can be done during install of the device or via configuration later.
+Also there is a possibility to export your setup into a template so you can share with others
 
 ### How to Use During Install.
 See [[Modbus‐Setup]] or [[SNMP Setup]]
 
-### How to Use During Configuration.
+### How to Use Template Import During Configuration.
 1. Go to your Protocol Wizard device → **Configure** (gear icon)
 2. Select **Load Template**
 3. Choose your device (SDM630, Waveshare relay, etc.)
 4. Click Load → new entities appear instantly
 
-### Creating Your Own
+### How to Use Template Export During Configuration.
+1. Go to your Protocol Wizard device → **Configure** (gear icon)
+2. Select **Export Template**
+3. Choose the name of the file (.json automatically added)
+4. Click Save → Entities are transformed into a template.
+
+### Experimenting with Your Own
 Templates are simple JSON files placed in `/config/custom_components/protocol_wizard/templates/modbus/` (for modbus, use specific protocol sub dir)
 
 Example structure:
