@@ -11,7 +11,7 @@
 
 ## Option 2: Manual Install
 1. Download the latest release from [GitHub Releases](https://github.com/partach/protocol_wizard/releases)
-2. Copy the `protocol_wizard` folder to `/config/custom_components/`
+2. Copy the `custom_components/protocol_wizard` folder to `/config/custom_components/`
 3. Restart Home Assistant
 
 ## Frontend Card
