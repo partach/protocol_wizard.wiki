@@ -1,19 +1,20 @@
 For those wanting to try but are hesitant, there is good news.<br>
-You can keep your YAML in tact, including sensor and dip your feet in the water first.<br>
-See below code example. To try for example device below with the protocol wizzard.<br>
+You can keep your YAML in tact, including sensors and dip your feet in the water first.<br>
+See below code example. It is an existing YAML file example before switch over<br>
 1) install the protocol wizzard [[Installation Guide]]. ***But don't restart HA yet!***<br>
 2) In the yaml file for your modbus (or other type of) device, use a non existing directory for the port (add one character for example).
-   - in the example i used 'testdev' directory while that normally is dev (see example below)/
+   - in the example i used 'testdev' directory while that normally is dev (see example below)
 3) Save the file, now reboot.
-4) On boot, the modbus setup of that device will fail but all entities stay intact.
-5) Add integration protocol_wizard, add device [[Modbus‐Setup]], [[Configuring Device]]
+4) On boot, the modbus setup of that device will fail but all entities stay intact! (allthough no data is logged during trial period)
+5) Add integration protocol_wizard, add your device using same basic settings and port [[Modbus‐Setup]], [[Configuring Device]]
   - Tip: Use template SDM630 in the example below when installing this device.
-6) All entities will appear.
-7) If you don't like what you see. Delete the device (in the hub window via 3-dot menu of the device)
-8) replace 'testdev' in the yaml file back to 'dev'. Reboot HA
-9) All back to original state.
+6) All Entities will appear.
+7) If you don't like what you see, Delete the device (in the hub window via 3-dot menu of the device)
+8) Replace 'testdev' in the yaml file back to 'dev'. 
+9) Reboot HA again.
+10) All back to original state.
 
-exiting YAML created device example:
+existing YAML created device example:
 ```
 - name: SDM630
   type: serial
@@ -42,4 +43,6 @@ exiting YAML created device example:
       slave: 1
       unit_of_measurement: Volts
       unique_id: SDM630.param2
+
+... etc.
 ```
