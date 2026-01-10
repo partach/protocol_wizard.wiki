@@ -2,6 +2,11 @@
 
 Protocol Wizard supports **Modbus RTU (serial)** and **Modbus TCP/UDP**.
 
+<p align="center">
+  <img src="https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-config9.png" width="300" alt="Runtime entity configuration"/>
+  <br><em>Modbus Device Setup</em>
+</p>
+
 ### Step-by-Step
 1. Add Integration → Select **Modbus**
 2. Choose connection type:
@@ -11,10 +16,14 @@ Protocol Wizard supports **Modbus RTU (serial)** and **Modbus TCP/UDP**.
 3. Fill in:
    - Device Name
    - Slave ID (usually 1)
-   - Test register (e.g., 0 or 30001) + size (1–2)
+   - Chose to use template or not
+     - if not template:
+       - Test register (e.g., 0 or 30001) + size (1–2)
+     - If template select template (test register for connection is retrieved from template)
    - Serial: port, baudrate (9600/19200 common), parity, stopbits
    - TCP/UDP: host IP, port (502 default)
 4. Integration auto-tests connection → success = ready!
+   - If chosen for template then all entities are already created for you
 
 ### Tips for Reliable RS-485 Bus
 - Use **120Ω termination resistors** at **both ends** only
