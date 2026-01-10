@@ -27,5 +27,11 @@ Protocol Wizard supports **SNMP v1/v2c** (v3 planned).
 - Enter OID (e.g., `.1.3.6.1.2.1.1.1.0` for sysDescr)
 - Choose data type → Read → see result
 - The integration automatically does a get or a walk regarding the OID. For tables → Press table button → view results in table
+<p align="center">
+  <img src="https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-card-snmp.png" width="350" alt="SNMP Wizard Card"/>
+  <br><em>Probe and control any register in real-time with the included card</em>
+</p>
+
+For SNMP 'register the Address' is the OID see https://mibs.observium.org/mib/IF-MIB/#interfaces for details
 
 Next: [[Using the Card]] or [[Templates]]
