@@ -1,15 +1,19 @@
 # Device Templates
 
 Templates let you import pre-defined entities for popular devices with one click — no manual entry needed.
+This can be done during install of the device or via configuration later.
 
-### How to Use
+### How to Use During Install.
+See [[Installation Guide]]
+
+### How to Use During Configuration.
 1. Go to your Protocol Wizard device → **Configure** (gear icon)
 2. Select **Load Template**
 3. Choose your device (SDM630, Waveshare relay, etc.)
 4. Click Load → new entities appear instantly
 
 ### Creating Your Own
-Templates are simple JSON files placed in `/config/custom_components/protocol_wizard/templates/`
+Templates are simple JSON files placed in `/config/custom_components/protocol_wizard/templates/modbus/` (for modbus, use specific protocol sub dir)
 
 Example structure:
 ```json
@@ -29,7 +33,7 @@ Example structure:
   }
 ]
 ```
-For SNMP:
+For SNMP `/config/custom_components/protocol_wizard/templates/snmp/` :
 ```
 [
   {
