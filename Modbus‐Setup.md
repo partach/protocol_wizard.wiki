@@ -22,10 +22,24 @@ Protocol Wizard supports **Modbus RTU (serial)** and **Modbus TCP/UDP**.
 - Max 32 devices per bus (or 247 with repeaters)
 - Common issues: wrong baudrate, missing ground, reflections → use termination
 
+<p align="center">
+  <img src="https://github.com/partach/ha_modbus_wizard/raw/main/120ohm.png" width="600" alt="120 ohm"/>
+  <br><em>how to apply the 120 ohm resistor with multiple devices attached on the bus</em>
+</p>
+
 ### Using the Card
 - Add **Protocol Wizard Card** to dashboard
 - Select your Modbus device
 - Read any register live (auto-detect type)
 - Create permanent sensors with scaling, units, etc.
+
+<p align="center">
+  <img src="https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-card-modbus.png" width="350" alt="Modbus Wizard Card"/>
+  <br><em>Probe and control any register in real-time with the included card</em>
+</p>
+
+For modbus enter at least the address, data type and register type (leave auto for read if you do not know).
+When trying to write to the device always select the right register type. Can only be  holding or Coil (discrete and input are read only)
+Use 'Raw Mode' to skip internal decoding and paste the data in raw formats (Hex, Ascii, Binary)
 
 Next: [Using the Card](Using-the-Card) or [Templates](Templates)
