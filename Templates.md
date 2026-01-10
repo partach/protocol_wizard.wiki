@@ -41,4 +41,4 @@ For SNMP:
 ]
 ```
 Send your templates to me (@partach) — I can include them in future releases!
-See existing templates: [SDM630](https://github.com/partach/protocol_wizard/blob/main/templates/modbus/SDM630-full.json?referrer=grok.com)
+See existing templates: [SDM630](https://github.com/partach/protocol_wizard/blob/main/templates/modbus/SDM630_full.json)
