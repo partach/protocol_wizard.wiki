@@ -4,8 +4,10 @@ Welcome to the protocol_wizard wiki!
 **Universal protocol integration for Home Assistant**  
 Add, configure, test, and control devices using standard protocols — **completely from the UI, no YAML, no restarts**.
 
-![Protocol Wizard Card](https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-card-modbus.png)  
-*Read/write registers/OIDs live — perfect for discovery and testing*
+<p align="center">
+  <img src="https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-config1.png" width="600" alt="Runtime entity configuration"/>
+  <br><em>Add and configure sensors at runtime — no reboots required</em>
+</p><br>
 
 ## Summary
 Protocol Wizard is a **powerful, user-friendly integration** that lets you connect almost any device speaking a standard protocol (Modbus, SNMP, and more coming soon) without touching YAML files.
@@ -18,6 +20,11 @@ Protocol Wizard is a **powerful, user-friendly integration** that lets you conne
 - **Multi-protocol support** — Modbus (serial + TCP/UDP) + SNMP (get/walk)
 - **No restarts needed** — changes apply instantly
 - **Advanced options** — scaling, offset, byte/word order, format strings, JSON options for selects
+
+<p align="center">
+  <img src="https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-card-modbus.png" width="300" alt="Runtime entity configuration"/>
+  <br><em>powerfull card for device exploration</em>
+</p><br>
 
 Perfect for:
 - Modbus energy meters (SDM630, SDM230, etc.)
