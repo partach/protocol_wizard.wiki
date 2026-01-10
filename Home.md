@@ -42,7 +42,7 @@ See → [[Installation-Guide]]
 
 
 ## Getting Started
-- [[Modbus Setup]]
+- [[Modbus‐Setup]]
 - [[SNMP Setup]]
 - [[Using the Card]]
 - [[Templates]]
