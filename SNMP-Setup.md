@@ -26,6 +26,6 @@ Protocol Wizard supports **SNMP v1/v2c** (v3 planned).
 - Select your SNMP device
 - Enter OID (e.g., `.1.3.6.1.2.1.1.1.0` for sysDescr)
 - Choose data type → Read → see result
-- For tables → use walk mode → view results in table
+- The integration automatically does a get or a walk regarding the OID. For tables → Press table button → view results in table
 
-Next: [Using the Card](Using-the-Card) or [Templates](Templates)
+Next: [[Using the Card]] or [[Templates]]
