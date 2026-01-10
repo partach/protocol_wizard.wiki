@@ -52,6 +52,7 @@ See → [[Installation-Guide]]
 - [[Modbus‐Setup]]
 - [[SNMP Setup]]
 - [[Using the Card]]
+- [[Configuring Device]]
 - [[Templates]]
 - [[Advanced Options]]
 
