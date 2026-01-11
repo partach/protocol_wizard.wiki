@@ -59,7 +59,7 @@ When adding or editing a register, the following fields are available:
 | **options**        | No       | -             | JSON mapping for select entity (e.g., `{"0": "Off", "1": "On"}`)                                                 |
 | **byte_order**     | No       | `big`         | Byte order within each word (big/little)                                                                         |
 | **word_order**     | No       | `big`         | Order of the 16-bit words (big/little) for multi-register values                                                 |
-| **format**         | No       | -             | python formating for read values like {d}d {h}h {m}m for seconds to human readible value                         |
+| **format**         | No       | -             | python formating for read values like {d}d {h}h {m}m for seconds to human readible value or {value:.2f}                     |
 | **min**            | No       | -             | Minimum value for writeable number entities                                                                       |
 | **max**            | No       | -             | Maximum value for writeable number entities                                                                       |
 | **step**           | No       | `1.0`         | Step size for number entity adjustments                                                                          |
