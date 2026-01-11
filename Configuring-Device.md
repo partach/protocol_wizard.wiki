@@ -53,6 +53,9 @@ When adding or editing a register, the following fields are available:
 | **unit**           | No       | -             | Unit of measurement (e.g., "V", "A", "W")                                                                        |
 | **scale**          | No       | `1.0`         | Multiplier applied after decoding (`value × scale + offset`)                                                     |
 | **offset**         | No       | `0.0`         | Additive offset after scaling                                                                                    |
+| **device_class**         | No       | -         | Indicate HA device class (identifying device type)                                                   |
+| **state_class**         | No       | -         | Indicate HA state class (how to interpret the state)                                                  |
+| **entity_class**         | No       | -         | Indicate HA entity class (where to display in device overview)                                       |
 | **options**        | No       | -             | JSON mapping for select entity (e.g., `{"0": "Off", "1": "On"}`)                                                 |
 | **byte_order**     | No       | `big`         | Byte order within each word (big/little)                                                                         |
 | **word_order**     | No       | `big`         | Order of the 16-bit words (big/little) for multi-register values                                                 |
