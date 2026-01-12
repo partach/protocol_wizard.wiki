@@ -31,6 +31,7 @@ Understandable, see [[Switching over from YAML]]. You can test drive!
 
 Perfect for:
 - Modbus energy meters (SDM630, SDM230, etc.)
+- All MQTT devices
 - Modbus enabled Inverters, Waveshare relays, digital inputs, etc.
 - Generally all Modbus enabled devices
 - SNMP-enabled switches, routers, UPS, printers
@@ -58,6 +59,7 @@ See → [[Installation-Guide]]
 ## Getting Started
 - [[Modbus‐Setup]]
 - [[SNMP Setup]]
+- [[MQTT Guide]]
 - [[Using the Card]]
 - [[Configuring Device]]
 - [[Templates]]
