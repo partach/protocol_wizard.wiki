@@ -41,7 +41,8 @@ Here you can:
 - Edit Entity: via dropdown you can select the entity for which you want to edit the details 
 
 
-When adding or editing a register, the following fields are available:
+When adding or editing a register (for Modbus), the following fields are available:
+(Many are Modbus specific)
 
 | Field              | Required | Default       | Description                                                                                                      |
 |--------------------|----------|---------------|------------------------------------------------------------------------------------------------------------------|
