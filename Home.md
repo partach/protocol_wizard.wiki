@@ -10,7 +10,7 @@ Add, configure, test, and control devices using standard protocols — **complet
 </p><br>
 
 ## Summary
-Protocol Wizard is a **powerful, user-friendly integration** that lets you connect almost any device speaking a standard protocol ([Modbus](https://en.wikipedia.org/wiki/Modbus), [SNMP](https://en.wikipedia.org/wiki/Simple_Network_Management_Protocol), and more coming soon) without touching YAML files.
+Protocol Wizard is a **powerful, user-friendly integration** that lets you connect almost any device speaking a standard protocol ([Modbus](https://en.wikipedia.org/wiki/Modbus), [SNMP](https://en.wikipedia.org/wiki/Simple_Network_Management_Protocol), [MQTT](https://nl.wikipedia.org/wiki/MQTT), and more coming soon) without touching YAML files.
 
 ### But I have YAML today an i am not sure if i want to switch
 Understandable, see [[Switching over from YAML]]. You can test drive!
@@ -47,8 +47,9 @@ Perfect for:
 ## Supported Protocols
 - **Modbus** — serial (RS-485) or TCP/UDP, multiple slaves
 - **SNMP** — v1/v2c (get, walk), community or auth
+- **MQTT** 
 
-More coming based on popular demand (MQTT, BACnet, KNX, ...)
+More coming based on popular demand (BACnet, KNX, ...)
 
 ## Installation
 See → [[Installation-Guide]]
