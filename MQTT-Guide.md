@@ -3,6 +3,10 @@
 <!--StartFragment--><html><head></head><body>
 <h2>What is MQTT?</h2>
 <p><strong>MQTT (Message Queuing Telemetry Transport)</strong> is a lightweight messaging protocol designed for IoT devices. Think of it as a <strong>bulletin board</strong> where devices post messages (publish) and read messages (subscribe).</p>
+<p align="center">
+    <img src="https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-card-mqtt.png" width="310" alt="MQTT Wizard Card"/>
+  <br><em>The MQTT configured card let's your control parameters explained below</em>
+</p>
 <h3>Real-World Analogy</h3>
 <p>Imagine a <strong>post office with mailboxes</strong>:</p>
 <ul>
