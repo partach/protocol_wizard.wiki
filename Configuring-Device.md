@@ -18,7 +18,7 @@ If other devices are already installed (else see Installation Guide).
 2. Enter:
    - Slave ID (usually 1)
    - Use a template?
-      - select option and chose available template. You can add your own user created templates in  config/protocol_wizard/templates/<protocol name>/
+      - select option and chose available template. You can add your own user created templates in  config/protocol_wizard/templates/-protocol name-/
    - Don't use a template
       - A test register address (often 0 or 30001 → use 0 in the integration) must be provided. The integration will try to make a valid connection (required)
       - Test register size (usually 1 or 2)
