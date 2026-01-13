@@ -25,9 +25,9 @@ Understandable, see [[Switching over from YAML]]. You can test drive!
 - **Advanced options** — scaling, offset, byte/word order, format strings, JSON options for selects
 
 <p align="center">
-  <img src="https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-card-modbus.png" width="330" alt="Modbus Wizard Card"/>
-  <img src="https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-card-snmp.png" width="350" alt="SNMP Wizard Card"/>
-    <img src="https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-card-mqtt.png" width="310" alt="MQTT Wizard Card"/>
+  <img src="https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-card-modbus.png" width="300" alt="Modbus Wizard Card"/>
+  <img src="https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-card-snmp.png" width="310" alt="SNMP Wizard Card"/>
+    <img src="https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-card-mqtt.png" width="290" alt="MQTT Wizard Card"/>
   <br><em>Probe and control any register in real-time with the included card</em>
 </p>
 
