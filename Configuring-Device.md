@@ -5,7 +5,7 @@ If other devices are already installed (else see Installation Guide).
 1. Click **Add Hub**
 
 
-2. When adding a device the next step is to select the protocol the device has (Modbus / SNMP / etc.)
+2. When adding a device the next step is to select the protocol the device has (Modbus / SNMP / MQTT / etc.)
 <p align="center">
   <img src="https://github.com/partach/protocol_wizard/raw/main/pictures/pwz-config3.png" width="600" alt="Runtime entity configuration"/>
   <br><em>Choose Protocol - no restarts required</em>
