@@ -4,8 +4,11 @@ Templates let you import pre-defined entities for popular devices with one click
 This can be done during install of the device or via configuration later.
 Also there is a possibility to export your setup into a template so you can share with others
 
+A new feature is added to store self created templates locally. In this way the integration won't delete them by update.
+When exporting select that you want to store it locally. In this way you don't loose it.
+
 ### How to Use During Install.
-See [[Modbus‐Setup]] or [[SNMP Setup]]
+See [[Modbus‐Setup]] or [[SNMP Setup]] or [[MQTT Guide]]
 
 ### How to Use Template Import During Configuration.
 1. Go to your Protocol Wizard device → **Configure** (gear icon)
@@ -17,7 +20,13 @@ See [[Modbus‐Setup]] or [[SNMP Setup]]
 1. Go to your Protocol Wizard device → **Configure** (gear icon)
 2. Select **Export Template**
 3. Choose the name of the file (.json automatically added)
-4. Click Save → Entities are transformed into a template.
+4. Chose location (recommend user space)
+5. Click Save → Entities are transformed into a template.
+
+## Other Options with templates
+Delete a self created template. This can be done from the same menu as explained above
+
+
 
 ### Experimenting with Your Own
 Templates are simple JSON files placed in `/config/custom_components/protocol_wizard/templates/modbus/` (for modbus, use specific protocol sub dir)
