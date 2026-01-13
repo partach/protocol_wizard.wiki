@@ -2,8 +2,9 @@ For those wanting to try but are hesitant, there is good news.<br>
 You can keep your YAML in tact, including sensors and dip your feet in the water first.<br>
 See below code example. It is an existing YAML file example before switch over<br>
 1) Install the protocol wizzard [[Installation Guide]]. ***But don't restart HA yet!***<br>
-2) In the yaml file for your modbus (or other type of) device, use a non existing directory for the port (add one character for example).
+2) In the yaml file for your modbus (or other type of) device, use a non existing directory for the host/port (add one character for example).
    - in the example i used 'testdev' directory while that normally is dev (see example below)
+   - If you only declare one device in the yaml file you can also opt for placing a # mark in configuration.yaml in front of where the yaml is loaded.
 3) Save the file, now reboot.
 4) On boot, the modbus setup of that device will fail but all entities stay intact! (allthough no data is logged during trial period)
 5) Add integration protocol_wizard, add your device using same basic settings and port [[Modbus‐Setup]], [[Configuring Device]]
