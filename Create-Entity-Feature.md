@@ -27,8 +27,8 @@ The entity is created with appropriate settings based on the read operation:
 - Word order
 - Read/write mode (defaults to read-only for safety)
 - Scale and offset (defaults to 1.0 and 0.0)
-- Options
-- Format
+- Options  (See [[Value Mapping Guide]])
+- Format  (See [[Value Mapping Guide]])
 
 #### For SNMP:
 - OID address
