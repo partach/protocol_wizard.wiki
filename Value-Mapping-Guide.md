@@ -1,4 +1,4 @@
-# With the Options Field
+# With the Options / Format Field
 
 ## User Question
 "I read a Modbus int value (example '41'), but I want to output text instead. If '41' then 'On', if '43' then 'Off'. Is this possible?"
