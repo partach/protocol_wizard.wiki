@@ -57,10 +57,10 @@ When adding or editing a register (for Modbus), the following fields are availab
 | **device_class**         | No       | -         | Indicate HA device class (identifying device type)                                                   |
 | **state_class**         | No       | -         | Indicate HA state class (how to interpret the state)                                                  |
 | **entity_class**         | No       | -         | Indicate HA entity class (where to display in device overview)                                       |
-| **options**        | No       | -             | JSON mapping for select entity (e.g., `{"0": "Off", "1": "On"}`)                                                 |
+| **options**        | No       | -             | JSON mapping for select entity (e.g., `{"0": "Off", "1": "On"}`). See [[Value Mapping Guide]])                                               |
 | **byte_order**     | No       | `big`         | Byte order within each word (big/little)                                                                         |
 | **word_order**     | No       | `big`         | Order of the 16-bit words (big/little) for multi-register values                                                 |
-| **format**         | No       | -             | python formating for read values like {d}d {h}h {m}m for seconds to human readible value or {value:.2f}                     |
+| **format**         | No       | -             | python formating for read values like {d}d {h}h {m}m for seconds to human readible value or {value:.2f}   (See [[Value Mapping Guide]])                     |
 | **min**            | No       | -             | Minimum value for writeable number entities                                                                       |
 | **max**            | No       | -             | Maximum value for writeable number entities                                                                       |
 | **step**           | No       | `1.0`         | Step size for number entity adjustments                                                                          |
