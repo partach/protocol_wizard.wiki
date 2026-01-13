@@ -61,4 +61,4 @@ For SNMP `/config/custom_components/protocol_wizard/templates/snmp/` :
 ]
 ```
 Send your templates to me (@partach) — I can include them in future releases!
-See existing templates: [SDM630](https://github.com/partach/protocol_wizard/blob/main/templates/modbus/SDM630_full.json)
+See existing templates: [SDM630](https://github.com/partach/protocol_wizard/raw/main/custom_components/protocol_wizard/templates/modbus/SDM630_full.json)
