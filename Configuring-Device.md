@@ -17,9 +17,12 @@ If other devices are already installed (else see Installation Guide).
 1. Select connection type: **Serial** or **IP (TCP/UDP)**
 2. Enter:
    - Slave ID (usually 1)
-   - A test register address (often 0 or 30001 → use 0 in the integration)
-   - Test register size (usually 1 or 2)
-3. Provide connection details (port, baudrate, host, etc.)
+   - Use a template?
+      - select option and chose available template. You can add your own user created templates in  config/protocol_wizard/templates/<protocol name>/
+   - Don't use a template
+      - A test register address (often 0 or 30001 → use 0 in the integration) must be provided. The integration will try to make a valid connection (required)
+      - Test register size (usually 1 or 2)
+3. Provide connection details (port, baudrate, host, etc.). Still required as templates only give register information.
 4. The integration will auto-test connectivity **if no connection can be made, Adding the device fails!**
 
 <p align="center">
