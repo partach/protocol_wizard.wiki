@@ -38,7 +38,7 @@ Perfect for:
 - Generally all Modbus enabled devices
 - SNMP-enabled switches, routers, UPS, printers
 - Relay boards, industrial sensors, building automation
-- Any device where you want to avoid YAML mess and maintenance
+- Ambition: Any device where you want to avoid YAML mess and maintenance
 
 ## Quick Start
 1. Install via **HACS** (recommended; comming) or manual download
