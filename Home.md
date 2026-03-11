@@ -38,6 +38,7 @@ Perfect for:
 - Generally all Modbus enabled devices
 - SNMP-enabled switches, routers, UPS, printers
 - Relay boards, industrial sensors, building automation
+- Bacnet devices
 - Ambition: Any device where you want to avoid YAML mess and maintenance
 
 ## Quick Start
@@ -51,8 +52,9 @@ Perfect for:
 - **Modbus** — serial (RS-485) or TCP/UDP, multiple slaves
 - **SNMP** — v1/v2c (get, walk), community or auth
 - **MQTT** 
+- **BacNet**
 
-More coming based on popular demand (BACnet, KNX, ...)
+More coming based on popular demand (KNX, ...)
 
 ## Installation
 See → [[Installation-Guide]]
